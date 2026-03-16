@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<title>Página con Pestañas</title>
+
+<!--### FUENTE DE TEXTO (League Spartan) ###-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+
+<div id="tab1" class="tab-content active">
+<h2>Inicio</h2>
+<h1>Página de Utilidades de kiwiwi</h1>
+<p>Encuentra una variedad <strong>curiosa</strong> de utilidades.</p>
+
+<div class="tabs">
+<button class="tab-btn" onclick="openTab('tab2', this)" id="btn-rater">Rater</button>
+<button class="tab-btn" onclick="openTab('tab3', this)">Generador</button>
+<button class="tab-btn" onclick="openTab('tab4', this)" id="btn-form">Formulario</button>
+</div>
+
+</div>
+
+<div id="tab2" class="tab-content">
+<button class="tab-btn bck-btn" onclick="openTab('tab1', this)">◀</button>
+<h2>Rater</h2>
+<p>Aquí puedes mostrar los servicios que ofreces.</p>
+</div>
+
+<div id="tab3" class="tab-content">
+<button class="tab-btn bck-btn" onclick="openTab('tab1', this)">◀</button>
+<h2>Generador</h2>
+<p>Información de contacto o formulario.</p>
+</div>
+
+<div id="tab4" class="tab-content">
+<button class="tab-btn bck-btn" onclick="openTab('tab1', this)">◀</button>
+<h2>Formulario</h2>
+<p>Información de contacto o formulario.</p>
+</div>
+
+<div id="bottom-div">
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
